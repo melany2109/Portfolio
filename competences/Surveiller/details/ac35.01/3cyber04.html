@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AC35.01Cyber | Analyse de trafic applicatif</title>
+
+    <link rel="stylesheet" href="../../../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo-container">
+        <a href="../../../../index.html" class="logo-brand">Mélanie Bride</a>
+    </div>
+
+    <ul>
+        <li><a href="../../../../index.html">Accueil</a></li>
+        <li><a href="../../../../autres/competences.html" class="active">Compétences</a></li>
+        <li><a href="../../../../autres/about.html">À propos</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <a href="../../projet-ac35.01.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Retour au projet
+    </a>
+
+    <div class="glass-card">
+
+        <!-- HERO -->
+        <header class="skill-hero">
+
+            <div class="skill-icon-large">
+                <i class="fas fa-network-wired"></i>
+            </div>
+
+            <div class="skill-title-block">
+
+                <p class="subtitle">
+                    AC35.01Cyber – Surveiller l’activité du système d’information
+                </p>
+
+                <h1>
+                    R3.CYBER.16 – Analyse du trafic applicatif (OWASP Juice Shop)
+                </h1>
+
+            </div>
+
+        </header>
+
+        <section class="skill-content-grid">
+
+            <!-- CONTEXTE -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-info-circle"></i> Contexte</h3>
+
+                <p>
+                    Dans le cadre d’un TP sur l’application OWASP Juice Shop, j’ai analysé le comportement
+                    d’une application web volontairement vulnérable afin d’observer les échanges HTTP
+                    et le fonctionnement des requêtes client/serveur.
+                    <br><br>
+                    L’objectif n’était pas uniquement d’exploiter des failles, mais surtout de comprendre
+                    comment une application web réagit face à des requêtes anormales et comment ces comportements
+                    peuvent être détectés via une analyse du trafic.
+                    <br><br>
+                    Ce travail s’inscrit dans une démarche de surveillance et d’observation du système d’information
+                    à travers l’analyse des flux réseau et des requêtes HTTP.
+                </p>
+
+                <div class="tags">
+                    <span>OWASP Juice Shop</span>
+                    <span>HTTP</span>
+                    <span>Burp Suite</span>
+                    <span>Analyse réseau</span>
+                    <span>Web Security</span>
+                </div>
+
+            </div>
+
+            <!-- SURVEILLANCE -->
+            <div class="skill-card">
+
+                <h3><i class="fas fa-eye"></i> Observation du système</h3>
+
+                <ul class="experience-list">
+
+                    <li><i class="fas fa-check"></i> Analyse des requêtes HTTP envoyées par l’application</li>
+
+                    <li><i class="fas fa-check"></i> Identification des routes et endpoints accessibles</li>
+
+                    <li><i class="fas fa-check"></i> Observation des réponses serveur selon les actions utilisateur</li>
+
+                    <li><i class="fas fa-check"></i> Étude des comportements anormaux (erreurs, injections)</li>
+
+                    <li><i class="fas fa-check"></i> Compréhension des échanges client / serveur</li>
+
+                </ul>
+
+            </div>
+
+            <!-- OUTILS -->
+            <div class="skill-card">
+
+                <h3><i class="fas fa-tools"></i> Outils de surveillance</h3>
+
+                <ul class="experience-list">
+
+                    <li><i class="fas fa-check"></i> Burp Suite (interception HTTP/HTTPS)</li>
+
+                    <li><i class="fas fa-check"></i> Navigateur web (analyse des requêtes)</li>
+
+                    <li><i class="fas fa-check"></i> Console développeur</li>
+
+                    <li><i class="fas fa-check"></i> Application OWASP Juice Shop</li>
+
+                </ul>
+
+            </div>
+
+            <!-- COMPORTEMENTS OBSERVES -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-search"></i> Comportements observés</h3>
+
+                <p>
+                    L’analyse du trafic a permis d’identifier différents comportements de l’application en fonction
+                    des requêtes envoyées :
+                </p>
+
+                <ul class="experience-list">
+
+                    <li>Réponses différentes selon les paramètres envoyés dans les requêtes HTTP</li>
+
+                    <li>Présence d’erreurs exploitables lors de saisies non conformes</li>
+
+                    <li>Modification du contenu affiché en fonction des données de session</li>
+
+                    <li>Comportements incohérents lors d’injections dans les champs utilisateur</li>
+
+                    <li>Exposition de certaines informations dans les réponses serveur</li>
+
+                </ul>
+
+            </div>
+
+            <!-- ROLE BURP -->
+            <div class="skill-card">
+
+                <h3><i class="fas fa-project-diagram"></i> Analyse avec Burp Suite</h3>
+
+                <ul class="experience-list">
+
+                    <li><i class="fas fa-check"></i> Interception des requêtes HTTP en temps réel</li>
+
+                    <li><i class="fas fa-check"></i> Modification des paramètres envoyés au serveur</li>
+
+                    <li><i class="fas fa-check"></i> Observation des réponses après modification</li>
+
+                    <li><i class="fas fa-check"></i> Identification des points d’entrée applicatifs</li>
+
+                </ul>
+
+            </div>
+
+            <!-- RISQUES -->
+            <div class="skill-card">
+
+                <h3><i class="fas fa-exclamation-triangle"></i> Risques identifiés</h3>
+
+                <ul class="experience-list">
+
+                    <li><i class="fas fa-check"></i> Exposition d’informations via les réponses HTTP</li>
+
+                    <li><i class="fas fa-check"></i> Comportements non sécurisés des endpoints</li>
+
+                    <li><i class="fas fa-check"></i> Possibilité d’injection via les paramètres utilisateur</li>
+
+                    <li><i class="fas fa-check"></i> Mauvaise gestion des sessions</li>
+
+                </ul>
+
+            </div>
+
+            <!-- TRACE -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-folder-open"></i> Traces et réalisation</h3>
+
+                <div class="image-container">
+                    <img src="../../../../img/juice.png"
+                         alt="photo d'un défi">
+                </div>
+
+                <p style="margin-top:15px;">
+                    Défi : Exfiltrer le schéma de la base de données sans utiliser d’outils 
+                </p>
+
+                <div style="margin-top:20px;">
+                <p>Voici le lien du document complet si besoin :</p>
+                <p>Ce document est un dépôt de capture d'écran pour un suivi des défis au début ou les plus intéressants et ne représente en aucun cas un rapport professionnel finalisé et complet.</p>
+
+                <a href="https://docs.google.com/document/d/15Zf6_uea9BEjvBUM1XtlT64EGjlnZpruzjcwXRLbmbM/edit?usp=sharing"
+                   target="_blank"
+                   class="back-btn">
+                    <i class="fas fa-file-pdf"></i> Voir le document complet
+                </a>
+                </div>
+
+            </div>
+
+            <!-- BILAN -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-chart-line"></i> Bilan</h3>
+
+                <p>
+                    Ce travail m’a permis de comprendre comment une application web peut être analysée
+                    à travers son trafic réseau et ses réponses HTTP.
+                    <br><br>
+                    J’ai appris à identifier les comportements d’un système d’information en observant
+                    les échanges entre client et serveur, ce qui correspond directement à une logique
+                    de surveillance et d’analyse du système.
+                    <br><br>
+                    Cette expérience s’inscrit dans l’AC35.01Cyber, centrée sur la surveillance et la compréhension
+                    des activités d’un système d’information.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>

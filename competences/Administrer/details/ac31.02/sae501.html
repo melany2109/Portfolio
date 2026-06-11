@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AC31.02 | Documentation technique</title>
+    <link rel="stylesheet" href="../../../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <a href="../../../../index.html" class="logo-brand">Mélanie Bride</a>
+        </div>
+        <ul>
+            <li><a href="../../../../index.html">Accueil</a></li>
+            <li><a href="../../../../autres/competences.html" class="active">Compétences</a></li>
+            <li><a href="../../../../autres/about.html">À propos</a></li>
+        </ul>
+    </nav>
+
+    <main> 
+        <a href="../../projet-ac31-02.html" class="back-btn">
+            <i class="fas fa-arrow-left"></i> Retour au projet
+        </a>
+
+        <div class="glass-card">
+            <header class="skill-hero">
+                <div class="skill-icon-large">
+                    <i class="fab fa-python"></i>
+                </div>
+                <div class="skill-title-block">
+                    <p class="subtitle">Conception d’un réseau d’entreprise</p>
+                    <h1>SAE 5.01 Concevoir, réaliser et présenter une solution technique</h1>
+                </div>
+            </header>
+
+            <section class="skill-content-grid">
+                <!-- Bloc Présentation -->
+                <div class="skill-card">
+                    <h3><i class="fas fa-info-circle"></i> Présentation</h3>
+                    <p>Dans le cadre de la SAE 501, j’ai conçu une infrastructure de laboratoires virtuels basée sur Proxmox VE, répondant à un besoin réel : permettre à plusieurs utilisateurs d’accéder à des environnements de travail isolés, performants et administrables facilement.
+
+                    Ce projet m’a permis d’acquérir la compétence de conception d’un réseau en intégrant plusieurs contraintes essentielles.</p>
+                    <div class="tags">
+                        <span>Sécurité</span>
+                        <span>Supervision</span>
+                    </div>
+                </div>
+
+                <!-- Bloc Stats -->
+                <div class="skill-card">
+                    <h3><i class="fas fa-chart-bar"></i>J’ai également pris en compte</h3>
+                    <div class="experience-list">
+                        <p><i class="fas fa-check"></i> Haute disponibilité et évolutivité grâce à la virtualisation</li>
+                        <p><i class="fas fa-check"></i> Sécurité avec l’isolation des machines virtuelles</li>
+                        <p><i class="fas fa-check"></i> Supervision via les outils intégrés de Proxmox (CPU, RAM, stockage)</li>
+                        <p><i class="fas fa-check"></i> Gestion des performances (QoS) en limitant les ressources allouées aux VM</li>
+                    </div>
+                </div>
+
+                <!-- Bloc Projets -->
+                <div class="skill-card">
+                    <h3><i class="fas fa-project-diagram"></i> Réalisations</h3>
+                    <div class="mini-projects">
+                        <div class="mini-card">
+                            <h4>Sécurité</h4>
+                            <li> Isolation des machines virtuelles</li>
+                            <li> Gestion des accès via l’API Proxmox</li>
+                            <li> Environnements utilisateurs indépendants</li>
+                        </div>
+                        <div class="mini-card">
+                            <h4>Supervision</h4>
+                            <li> Surveillance des ressources (CPU, RAM, stockage)</li>
+                            <li> Utilisation des métriques Proxmox</li>
+                            <li> Analyse des performances des VM</li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloc Justification -->
+                <div class="skill-card">
+                    <h3><i class="fas fa-project-diagram"></i> Réalisations</h3>
+                    <div class="mini-projects">
+                        <div class="mini-card">
+                            <h4>Justification</h4>
+                            <p> Cette capture montre la configuration d’une machine virtuelle sur Proxmox.
+                                J’ai défini les ressources (CPU, RAM) afin d’optimiser les performances et éviter la saturation du serveur, ce qui s’inscrit dans une logique de QoS.
+                                La configuration du réseau via un bridge (vmbr0) permet d’intégrer la machine dans l’infrastructure réseau globale.
+                                Cela illustre ma capacité à concevoir une architecture virtualisée cohérente et adaptée aux besoins.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mini-card">
+                    <img src="../../../../img/proxmox.png" alt="Configuration Proxmox VE" class="grande-img">
+                 </div>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AC35.02Cyber | Test d’intrusion</title>
+
+    <link rel="stylesheet" href="../../../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo-container">
+        <a href="../../../../index.html" class="logo-brand">Mélanie Bride</a>
+    </div>
+
+    <ul>
+        <li><a href="../../../../index.html">Accueil</a></li>
+        <li><a href="../../../../autres/competences.html" class="active">Compétences</a></li>
+        <li><a href="../../../../autres/about.html">À propos</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <a href="../../projet-ac35.02.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Retour au projet
+    </a>
+
+    <div class="glass-card">
+
+        <header class="skill-hero">
+
+            <div class="skill-icon-large">
+                <i class="fas fa-bug"></i>
+            </div>
+
+            <div class="skill-title-block">
+
+                <p class="subtitle">
+                    AC35.02Cyber – Appliquer une méthodologie de tests de pénétration
+                </p>
+
+                <h1>
+                    R3.CYBER.16 – Rapport de test d’intrusion (Bug&Blog)
+                </h1>
+
+            </div>
+
+        </header>
+
+        <section class="skill-content-grid">
+
+            <!-- CONTEXTE -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-info-circle"></i> Contexte</h3>
+
+                <p>
+                    Dans le cadre d’un environnement de test pour l’entreprise fictive Bug&Blog Ltd,
+                    j’ai réalisé un audit de sécurité complet sur un serveur Ubuntu hébergeant un site WordPress.
+                    <br><br>
+                    L’objectif était d’identifier des vulnérabilités exploitables avant une mise en production,
+                    en simulant un scénario d’attaque réel en mode <b>grey box</b> (accès partiel).
+                </p>
+
+                <div class="tags">
+                    <span>Pentest</span>
+                    <span>Grey Box</span>
+                    <span>WordPress</span>
+                    <span>CVSS</span>
+                    <span>Nmap</span>
+                    <span>WPScan</span>
+                    <span>Nikto</span>
+                </div>
+
+            </div>
+
+            <!-- METHODOLOGIE -->
+            <div class="skill-card">
+                <h3><i class="fas fa-cogs"></i> Méthodologie</h3>
+
+                <ul class="experience-list">
+                    <li><i class="fas fa-check"></i> Reconnaissance réseau (Nmap)</li>
+                    <li><i class="fas fa-check"></i> Analyse des vulnérabilités (Nikto, WPScan)</li>
+                    <li><i class="fas fa-check"></i> Tests des services exposés</li>
+                    <li><i class="fas fa-check"></i> Exploitation contrôlée</li>
+                    <li><i class="fas fa-check"></i> Analyse des impacts (CIA / CVSS)</li>
+                </ul>
+            </div>
+
+            <!-- OUTILS -->
+            <div class="skill-card">
+                <h3><i class="fas fa-tools"></i> Outils</h3>
+
+                <ul class="experience-list">
+                    <li>Nmap</li>
+                    <li>Nikto</li>
+                    <li>WPScan</li>
+                    <li>OpenSSL</li>
+                    <li>Telnet</li>
+                </ul>
+            </div>
+
+            <!-- VULNERABILITES -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-shield-virus"></i> Vulnérabilités</h3>
+
+                <ul class="experience-list">
+                    <li><b>FTP anonyme</b> – accès non authentifié (CVSS 9.8)</li>
+                    <li><b>Apache obsolète</b> – version vulnérable + headers manquants</li>
+                    <li><b>Kernel Linux</b> – escalade de privilèges root</li>
+                    <li><b>SMTP relay ouvert</b> – envoi de spam</li>
+                    <li><b>Certificat auto-signé</b> – risque MITM</li>
+                </ul>
+
+            </div>
+
+            <!-- TRACE -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-folder-open"></i> Traces et réalisation</h3>
+
+                <div class="image-container">
+                    <img src="../../../../img/pentest.png"
+                         alt="résumé">
+                </div>
+
+                <p style="margin-top:15px;">
+                    Résumé des failles lors du pentest
+                </p>
+
+                <div style="margin-top:20px;">
+                <p>Voici le lien du document complet si besoin :</p>
+                <p>Ce document retrace tout le suivi du test d'intrusion effectué.</p>
+
+                <a href="https://docs.google.com/document/d/1Tn0zg_XOIBjSVu5C93pMEICrHKiQnv6a4REqeEzyI-Q/edit?usp=sharing"
+                   target="_blank"
+                   class="back-btn">
+                    <i class="fas fa-file-pdf"></i> Voir le document complet
+                </a>
+                </div>
+
+            </div>
+
+            <!-- ANALYSE -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-balance-scale"></i> Analyse critique</h3>
+
+                <p>
+                    Ce projet m’a permis de comprendre une méthodologie complète de test d’intrusion,
+                    de la reconnaissance jusqu’à l’exploitation.
+                    <br><br>
+                    Il montre qu’une mauvaise configuration peut compromettre tout un système.
+                </p>
+
+            </div>
+
+            <!-- BILAN -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-chart-line"></i> Bilan</h3>
+
+                <p>
+                    Ce travail répond à l’AC35.02Cyber et m’a permis de développer des compétences
+                    en pentest, analyse de vulnérabilités et rédaction de rapport de sécurité.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>

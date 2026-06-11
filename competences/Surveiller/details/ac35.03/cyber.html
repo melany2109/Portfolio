@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AC35.03Cyber | Réaction à un incident de sécurité</title>
+
+    <link rel="stylesheet" href="../../../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo-container">
+        <a href="../../../../index.html" class="logo-brand">Mélanie Bride</a>
+    </div>
+
+    <ul>
+        <li><a href="../../../../index.html">Accueil</a></li>
+        <li><a href="../../../../autres/competences.html" class="active">Compétences</a></li>
+        <li><a href="../../../../autres/about.html">À propos</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <a href="../../projet-ac35.03.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Retour au projet
+    </a>
+
+    <div class="glass-card">
+
+        <!-- HERO -->
+        <header class="skill-hero">
+
+            <div class="skill-icon-large">
+                <i class="fas fa-triangle-exclamation"></i>
+            </div>
+
+            <div class="skill-title-block">
+
+                <p class="subtitle">
+                    AC35.03Cyber – Réagir face à un incident de sécurité
+                </p>
+
+                <h1>
+                    SAE3.CYBER.04 – Analyse d’un incident de compromission (Boot2Root)
+                </h1>
+
+            </div>
+
+        </header>
+
+        <section class="skill-content-grid">
+
+            <!-- CONTEXTE -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-info-circle"></i> Contexte de l’incident</h3>
+
+                <p>
+                    Dans ce TP de type Boot2Root, une machine virtuelle volontairement vulnérable a été compromise
+                    dans un scénario simulant une attaque réelle.
+                    <br><br>
+                    L’objectif n’était pas uniquement d’exploiter la machine, mais également de comprendre
+                    les étapes d’une compromission complète et les impacts d’une intrusion réussie sur un système.
+                    <br><br>
+                    Le scénario peut être interprété comme un incident de sécurité nécessitant une analyse post-attaque :
+                    identification du point d’entrée, propagation et prise de contrôle du système.
+                </p>
+
+                <div class="tags">
+                    <span>Boot2Root</span>
+                    <span>Kali Linux</span>
+                    <span>Metasploit</span>
+                    <span>SSH</span>
+                    <span>Incident Response</span>
+                </div>
+
+            </div>
+
+            <!-- DETECTION -->
+            <div class="skill-card">
+
+                <h3><i class="fas fa-radar"></i> Détection de l’incident</h3>
+
+                <ul class="experience-list">
+
+                    <li><i class="fas fa-check"></i> Identification de l’adresse IP de la machine cible</li>
+
+                    <li><i class="fas fa-check"></i> Découverte des services exposés (SSH)</li>
+
+                    <li><i class="fas fa-check"></i> Analyse des vecteurs d’attaque possibles</li>
+
+                    <li><i class="fas fa-check"></i> Hypothèse de compromission par bruteforce</li>
+
+                </ul>
+
+            </div>
+
+            <!-- COMPROMISSION -->
+            <div class="skill-card">
+
+                <h3><i class="fas fa-user-secret"></i> Compromission du système</h3>
+
+                <ul class="experience-list">
+
+                    <li><i class="fas fa-check"></i> Utilisation de Metasploit (ssh_login)</li>
+
+                    <li><i class="fas fa-check"></i> Exploitation de comptes faibles / dictionnaires</li>
+
+                    <li><i class="fas fa-check"></i> Obtention d’un accès utilisateur distant</li>
+
+                    <li><i class="fas fa-check"></i> Escalade de privilèges jusqu’à root</li>
+
+                </ul>
+
+            </div>
+
+            <!-- IMPACT -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-biohazard"></i> Analyse de l’impact</h3>
+
+                <p>
+                    La compromission réussie de la machine entraîne une perte totale de contrôle du système.
+                    Un attaquant disposant des privilèges root peut :
+                </p>
+
+                <ul class="experience-list">
+
+                    <li>Accéder à toutes les données du système</li>
+
+                    <li>Modifier ou supprimer des fichiers critiques</li>
+
+                    <li>Installer des backdoors persistantes</li>
+
+                    <li>Intercepter ou détourner des services</li>
+
+                </ul>
+
+            </div>
+
+            <!-- REPONSE INCIDENT -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-shield"></i> Réponse à l’incident</h3>
+
+                <ul class="experience-list">
+
+                    <li><i class="fas fa-check"></i> Identification du vecteur d’attaque (SSH bruteforce)</li>
+
+                    <li><i class="fas fa-check"></i> Analyse des logs et connexions suspectes</li>
+
+                    <li><i class="fas fa-check"></i> Reconstitution de la chaîne d’attaque</li>
+
+                    <li><i class="fas fa-check"></i> Compréhension des failles exploitées</li>
+
+                </ul>
+
+            </div>
+
+            <!-- TRACE -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-folder-open"></i> Traces de l’incident</h3>
+
+                <div class="image-container">
+                    <img src="../../../../img/framework.png" alt="Compromission machine Boot2Root">
+                </div>
+
+                <p style="margin-top:15px;">
+                    Utilisation d'un framework de pentest.
+                </p>
+
+                <div style="margin-top:20px;">
+                    <p>
+                        <i class="fas fa-link"></i>
+                        Environnement utilisé :
+                        <a href="https://www.kali.org/"
+                           target="_blank"
+                           style="color:#4da3ff; text-decoration:underline;">
+                            Kali Linux
+                        </a>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- BILAN -->
+            <div class="skill-card full-width">
+
+                <h3><i class="fas fa-chart-line"></i> Bilan</h3>
+
+                <p>
+                    Ce TP m’a permis de comprendre le déroulement complet d’un incident de sécurité,
+                    depuis la compromission initiale jusqu’à la prise de contrôle totale du système.
+                    <br><br>
+                    Il met en évidence l’importance de la détection, de l’analyse et de la compréhension
+                    des attaques dans un contexte de réponse à incident.
+                    <br><br>
+                    Ce travail correspond directement à l’AC35.03Cyber.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>
